@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0
+- Questions to Azzy Brain, for paired owner and member devices. It can only answer: nothing can be operated through it.
+- Off until a link file is chosen on the Azzy devices page. Without one, nothing changes.
+
 ## 0.5.2
 - Removed the check code from the Azzy devices page; phones no longer use it.
 
