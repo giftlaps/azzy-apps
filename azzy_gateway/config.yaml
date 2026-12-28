@@ -1,0 +1,48 @@
+name: Azzy Gateway
+version: "0.5.2"
+slug: azzy_gateway
+image: ghcr.io/giftlaps/azzy-gateway
+description: Pairs Azzy phones and panels so that none of them holds a Home Assistant token
+stage: experimental
+arch: [amd64, aarch64]
+startup: application
+boot: auto
+ports:
+  8443/tcp: 8443
+ports_description:
+  8443/tcp: Azzy apps (encrypted)
+ingress: true
+ingress_port: 8099
+panel_title: Azzy devices
+panel_admin: true
+map:
+  - type: ssl
+    read_only: true
+options:
+  ha_host: homeassistant
+  ha_port: 8123
+  ha_token: ""
+  actor_key: ""
+  cert_file: /ssl/azzy/gateway.pem
+  key_file: /ssl/azzy/gateway.key
+  panel_origins:
+    - http://localhost:8081
+  advertised_address: ""
+schema:
+  ha_host: str
+  ha_port: port
+  ha_token: password
+  actor_key: password
+  cert_file: str
+  key_file: str
+  panel_origins: [str]
+  advertised_address: str?
+  relay_server: str?
+  relay_port: port?
+  relay_hub: str?
+  relay_key: password?
+  relay_domain: str?
+  relay_ca: str?
+  acme_accept_terms: bool?
+  acme_email: str?
+  acme_server: str?
