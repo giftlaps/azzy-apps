@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.0
+- Azzy Gateway now chooses the devices and words every answer about the home from its own readings. Azzy Brain only
+  works out what is being asked, and still cannot operate anything.
+- Doors, gates and garages can be given a sensor on the Azzy devices page. A sensor is trusted only after it has been
+  checked both closed and open.
+- A device that is not responding, or a sensor that disagrees with its controller, is reported as such.
+- Needs an up-to-date Azzy Brain. With an older one, questions about the home are not answered.
+
 ## 0.6.0
 - Questions to Azzy Brain, for paired owner and member devices. It can only answer: nothing can be operated through it.
 - Off until a link file is chosen on the Azzy devices page. Without one, nothing changes.

@@ -16,3 +16,10 @@ Remote access needs the settings your Azzy installer provides.
 Answers questions about the home; it cannot operate anything. On the **Azzy devices** page choose the link file your
 Azzy installer provides, then delete the file: it holds this hub's key. The Brain is told the names, rooms and states
 of devices, never people, cameras or motion sensors. **Disconnect** on the same page turns it off.
+
+Answers about the home can be wrong or incomplete. Check doors, gates and locks yourself before relying on them.
+
+### Sensors for doors and gates
+Under **Azzy Brain** on the **Azzy devices** page, choose the sensor fitted to each door, gate or garage. Then, where you
+can see it, close it and press **It is closed now**, open it and press **It is open now**. Until both are done the sensor
+is not treated as proof. After moving or replacing a sensor, press **Check again**.
