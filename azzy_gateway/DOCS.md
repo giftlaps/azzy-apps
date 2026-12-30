@@ -12,6 +12,11 @@ Pairs Azzy phones and panels with this hub, so that none of them holds a Home As
 
 Remote access needs the settings your Azzy installer provides.
 
+## Voice (optional)
+
+Install a speech-to-text app (such as Whisper) and a text-to-speech app (such as Piper), create a voice assistant that
+uses them, and set it as the preferred one. Paired phones and tablets can then speak to Azzy.
+
 ## Azzy Brain (optional)
 Answers questions about the home; it cannot operate anything. On the **Azzy devices** page choose the link file your
 Azzy installer provides, then delete the file: it holds this hub's key. The Brain is told the names, rooms and states

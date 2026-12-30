@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0
+- A browser-based app can now delete a Brain conversation, and is told how long to wait when asked to slow down.
+- Voice for paired owner and member devices: the hub turns speech into text and Azzy's reply into speech. It uses the
+  speech engines of your preferred voice assistant. Speaking cannot operate anything, and nothing said is kept.
+- Needs an Azzy app that knows about voice, and speech-to-text and text-to-speech set up on the hub.
+
 ## 0.7.0
 - Azzy Gateway now chooses the devices and words every answer about the home from its own readings. Azzy Brain only
   works out what is being asked, and still cannot operate anything.

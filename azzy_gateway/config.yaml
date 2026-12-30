@@ -1,5 +1,5 @@
 name: Azzy Gateway
-version: "0.7.0"
+version: "0.8.0"
 slug: azzy_gateway
 image: ghcr.io/giftlaps/azzy-gateway
 description: Pairs Azzy phones and panels so that none of them holds a Home Assistant token
