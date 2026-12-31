@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0
+- Voice assistants: the Azzy devices page can create a setup code for an Azzy agent in Home Assistant. Its key can
+  only ask Azzy Brain a question, only from inside the home, and can be removed at any time.
+
 ## 0.8.0
 - A browser-based app can now delete a Brain conversation, and is told how long to wait when asked to slow down.
 - Voice for paired owner and member devices: the hub turns speech into text and Azzy's reply into speech. It uses the
