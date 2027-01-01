@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.11.0
+- Switches and fans can be switched by typing or speaking, but only the ones you tick under "Switches and fans" on the
+  Azzy devices page. Everything starts unticked. Leave unticked anything that must not be turned off by mistake.
+- A ticked switch with "light" in its name is included when you ask for the lights.
+- An assistant you allowed to switch lights can also switch what you tick. Check that list before ticking.
+- Renaming a device in Home Assistant unticks it.
+
 ## 0.10.0
 - Lights can be switched on and off by typing or speaking: "turn off the study light", "lights off", "turn it off".
   Fixed rules decide this; Azzy Brain still operates nothing. A command that is not fully understood switches nothing,

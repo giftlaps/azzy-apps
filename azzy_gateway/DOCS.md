@@ -20,13 +20,17 @@ uses them, and set it as the preferred one. Paired phones and tablets can then s
 ## Voice assistants (optional)
 
 Under **Voice assistants** on the **Azzy devices** page, **Create a setup code** and paste it into the Azzy agent in
-Home Assistant. The agent can ask questions. It can switch lights only if you tick **may switch lights** for it; anyone
-who can speak to it can then do so. The code is shown once; remove the entry to end it.
+Home Assistant. The agent can ask questions. It can switch things only if you tick **may switch lights and allowed
+devices** for it; anyone who can speak to it can then do so. The code is shown once; remove the entry to end it.
 
-## Switching lights
+## Switching by chat and voice
 
 Paired owner and member devices can type or say *turn off the study light*, *turn on all the lights* or *turn it off*.
-Only Home Assistant lights are switched, on or off. A command that is not fully understood switches nothing.
+A command that is not fully understood switches nothing.
+
+Lights can always be switched. A switch or fan only if you tick it under **Switches and fans** on the **Azzy devices**
+page; everything starts unticked. Leave unticked anything that must not be turned off by mistake, such as a fridge,
+router, pump, alarm or medical equipment. Doors, gates, garages and locks cannot be operated this way.
 
 ## Azzy Brain (optional)
 Answers questions about the home; the Brain itself operates nothing. On the **Azzy devices** page choose the link file your
