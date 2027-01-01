@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.11.1
+- Answers read more naturally: "Right now the Geyser and Lounge Light are on." and "Done, the Lounge Light is off."
+- A light wired through a wall switch is found when you ask about it by name.
+- Say only a device's name and Azzy asks whether you want it on or off.
+- Settings such as "Network LED" and "Detach relay" are left out of general answers.
+- On a hub without the Azzy integration, apps no longer report that the hub could not be checked.
+- Corrected the instructions for `actor_key`.
+
 ## 0.11.0
 - Switches and fans can be switched by typing or speaking, but only the ones you tick under "Switches and fans" on the
   Azzy devices page. Everything starts unticked. Leave unticked anything that must not be turned off by mistake.

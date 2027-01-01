@@ -5,7 +5,7 @@ Pairs Azzy phones and panels with this hub, so that none of them holds a Home As
 ## Setup
 1. **Settings > People > Users**: add **Azzy Gateway**, not an administrator, local access only. Sign in as that user and
    create a long-lived access token.
-2. **Configuration** tab: set `ha_token`, `actor_key` (at least 32 random letters and numbers) and `ha_port` (8123
+2. **Configuration** tab: set `ha_token`, `actor_key` (at least 64 random characters, using only `0`-`9` and `a`-`f`) and `ha_port` (8123
    unless your hub uses another).
 3. Turn on **Start on boot** and **Show in sidebar**, then start the app.
 4. Open **Azzy devices** in the sidebar to pair a phone by scanning its code.
