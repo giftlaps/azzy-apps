@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.2
+- Naming just a room switches its lights: "switch off the study" or "the study room". Plugs, fans and other things in
+  the room stay as they are.
+
 ## 0.11.1
 - Answers read more naturally: "Right now the Geyser and Lounge Light are on." and "Done, the Lounge Light is off."
 - A light wired through a wall switch is found when you ask about it by name.
