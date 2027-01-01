@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.10.0
+- Lights can be switched on and off by typing or speaking: "turn off the study light", "lights off", "turn it off".
+  Fixed rules decide this; Azzy Brain still operates nothing. A command that is not fully understood switches nothing,
+  and Azzy reads each light back before saying it is on or off.
+- Paired owner and member devices can do this. A voice or messaging assistant cannot until you tick "may switch lights"
+  for it on the Azzy devices page.
+- Only lights. A light wired through a switch or relay is left alone, and Azzy says so.
+
 ## 0.9.0
 - Voice assistants: the Azzy devices page can create a setup code for an Azzy agent in Home Assistant. Its key can
   only ask Azzy Brain a question, only from inside the home, and can be removed at any time.

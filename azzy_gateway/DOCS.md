@@ -20,10 +20,16 @@ uses them, and set it as the preferred one. Paired phones and tablets can then s
 ## Voice assistants (optional)
 
 Under **Voice assistants** on the **Azzy devices** page, **Create a setup code** and paste it into the Azzy agent in
-Home Assistant. The agent can ask questions and nothing else. The code is shown once; remove the entry to end it.
+Home Assistant. The agent can ask questions. It can switch lights only if you tick **may switch lights** for it; anyone
+who can speak to it can then do so. The code is shown once; remove the entry to end it.
+
+## Switching lights
+
+Paired owner and member devices can type or say *turn off the study light*, *turn on all the lights* or *turn it off*.
+Only Home Assistant lights are switched, on or off. A command that is not fully understood switches nothing.
 
 ## Azzy Brain (optional)
-Answers questions about the home; it cannot operate anything. On the **Azzy devices** page choose the link file your
+Answers questions about the home; the Brain itself operates nothing. On the **Azzy devices** page choose the link file your
 Azzy installer provides, then delete the file: it holds this hub's key. The Brain is told the names, rooms and states
 of devices, never people, cameras or motion sensors. **Disconnect** on the same page turns it off.
 
