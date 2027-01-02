@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.0
+- Scenes by chat and voice: "run movie night". Tick each scene on the Azzy devices page first. A scene with a gate,
+  garage door, lock or alarm in it cannot be ticked, and every switch or fan in a scene must itself be ticked.
+
 ## 0.11.2
 - Naming just a room switches its lights: "switch off the study" or "the study room". Plugs, fans and other things in
   the room stay as they are.
